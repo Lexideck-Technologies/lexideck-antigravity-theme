@@ -1,0 +1,415 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1800 900" width="1800" height="900" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <radialGradient id="bgAura" cx="50%" cy="20%" r="36%">
+      <stop offset="0%" stop-color="#1a2642" stop-opacity="0.72"/>
+      <stop offset="42%" stop-color="#161229" stop-opacity="0.40"/>
+      <stop offset="78%" stop-color="#0a0c0e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cyanHalo" cx="42%" cy="19%" r="20%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0a0c0e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="violetHalo" cx="58%" cy="21%" r="20%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#0a0c0e" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="deckRim" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22e6ff"/>
+      <stop offset="36%" stop-color="#3b82f6"/>
+      <stop offset="70%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#d946ef"/>
+    </linearGradient>
+    <linearGradient id="deckSideLeft" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#062c43"/>
+      <stop offset="55%" stop-color="#0d2a5a"/>
+      <stop offset="100%" stop-color="#0f1f4a"/>
+    </linearGradient>
+    <linearGradient id="deckSideRight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1c1f5c"/>
+      <stop offset="55%" stop-color="#3b1d70"/>
+      <stop offset="100%" stop-color="#5a1770"/>
+    </linearGradient>
+    <linearGradient id="deckScreen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#041326"/>
+      <stop offset="50%" stop-color="#071026"/>
+      <stop offset="100%" stop-color="#140b2b"/>
+    </linearGradient>
+    <linearGradient id="stemGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#67e8f9"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="wmFill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#a5f3fc" stop-opacity="1"/>
+      <stop offset="48%" stop-color="#60a5fa" stop-opacity="1"/>
+      <stop offset="100%" stop-color="#3b82f6" stop-opacity="1"/>
+    </linearGradient>
+    <linearGradient id="wmStroke" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#cffafe" stop-opacity="1"/>
+      <stop offset="52%" stop-color="#bfdbfe" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#ddd6fe" stop-opacity="1"/>
+    </linearGradient>
+    <filter id="softGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur stdDeviation="4.5" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <filter id="deckGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="8" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <style>
+      .link-g0 { stroke-width: 1.35; stroke-linecap: round; opacity: 0.78; animation: linkPulse 5.4s ease-in-out infinite 0s; }
+      .link-g1 { stroke-width: 1.35; stroke-linecap: round; opacity: 0.72; animation: linkPulse 5.4s ease-in-out infinite 1.35s; }
+      .link-g2 { stroke-width: 1.35; stroke-linecap: round; opacity: 0.68; animation: linkPulse 5.4s ease-in-out infinite 2.7s; }
+      .link-g3 { stroke-width: 1.35; stroke-linecap: round; opacity: 0.75; animation: linkPulse 5.4s ease-in-out infinite 4.05s; }
+      .stem-line { stroke-width: 2.1; stroke-linecap: round; animation: stemPulse 3.6s ease-in-out infinite; }
+      .node-g0 { animation: nodePulse 5.2s ease-in-out infinite 0s; }
+      .node-g1 { animation: nodePulse 5.2s ease-in-out infinite 0.85s; }
+      .node-g2 { animation: nodePulse 5.2s ease-in-out infinite 1.7s; }
+      .node-g3 { animation: nodePulse 5.2s ease-in-out infinite 2.55s; }
+      .node-g4 { animation: nodePulse 5.2s ease-in-out infinite 3.4s; }
+      .node-g5 { animation: nodePulse 5.2s ease-in-out infinite 4.25s; }
+      .trace-anim { animation: tracePulse 4.8s ease-in-out infinite; }
+      @keyframes linkPulse {
+        0%, 100% { opacity: 0.56; }
+        50% { opacity: 0.96; }
+      }
+      @keyframes stemPulse {
+        0%, 100% { opacity: 0.72; }
+        50% { opacity: 1.0; }
+      }
+      @keyframes nodePulse {
+        0%, 100% { opacity: 0.65; }
+        50% { opacity: 1.0; }
+      }
+      @keyframes tracePulse {
+        0%, 100% { opacity: 0.65; }
+        50% { opacity: 1.0; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .link-g0, .link-g1, .link-g2, .link-g3,
+        .stem-line, .node-g0, .node-g1, .node-g2,
+        .node-g3, .node-g4, .node-g5, .trace-anim {
+          animation: none !important;
+        }
+      }
+    </style>
+  </defs>
+
+  <!-- Obsidian canvas + subtle radial aura -->
+  <rect width="1800" height="900" fill="#0a0c0e"/>
+  <rect width="1800" height="900" fill="url(#bgAura)"/>
+  <rect width="1800" height="900" fill="url(#cyanHalo)"/>
+  <rect width="1800" height="900" fill="url(#violetHalo)"/>
+
+  <!-- Safe-band hero transform: maps local y=50..442 cleanly into y=64..307 (7.1%..34.1%) -->
+  <g transform="translate(900, 64) scale(0.62) translate(-800, -50)">
+  <!-- Restrained distant constellation dust in six federation hues -->
+  <g>
+    <circle cx="1063.3" cy="202.9" r="1.90" fill="#38bdf8" opacity="0.34"/>
+    <circle cx="986.6" cy="94.0" r="1.10" fill="#a78bfa" opacity="0.29"/>
+    <circle cx="220.4" cy="327.7" r="1.49" fill="#fb923c" opacity="0.16"/>
+    <circle cx="520.9" cy="240.1" r="1.13" fill="#8fe9b3" opacity="0.15"/>
+    <circle cx="1368.4" cy="82.8" r="1.08" fill="#4d9fff" opacity="0.22"/>
+    <circle cx="237.0" cy="423.1" r="1.37" fill="#f472b6" opacity="0.24"/>
+    <circle cx="198.0" cy="43.7" r="1.82" fill="#fb923c" opacity="0.15"/>
+    <circle cx="985.4" cy="302.5" r="1.55" fill="#8fe9b3" opacity="0.29"/>
+    <circle cx="567.6" cy="136.4" r="1.25" fill="#fb923c" opacity="0.16"/>
+    <circle cx="1022.9" cy="190.2" r="1.08" fill="#a78bfa" opacity="0.26"/>
+    <circle cx="1083.6" cy="355.5" r="1.85" fill="#8fe9b3" opacity="0.23"/>
+    <circle cx="1026.3" cy="394.1" r="1.33" fill="#f472b6" opacity="0.17"/>
+    <circle cx="1367.9" cy="338.5" r="1.72" fill="#4d9fff" opacity="0.23"/>
+    <circle cx="971.8" cy="327.1" r="1.32" fill="#8fe9b3" opacity="0.24"/>
+    <circle cx="502.0" cy="416.8" r="1.67" fill="#4d9fff" opacity="0.24"/>
+    <circle cx="975.2" cy="336.4" r="1.84" fill="#38bdf8" opacity="0.20"/>
+    <circle cx="1003.3" cy="112.0" r="1.84" fill="#38bdf8" opacity="0.30"/>
+    <circle cx="1140.9" cy="341.5" r="1.87" fill="#a78bfa" opacity="0.27"/>
+    <circle cx="1293.4" cy="112.9" r="1.19" fill="#8fe9b3" opacity="0.20"/>
+    <circle cx="451.4" cy="103.0" r="1.51" fill="#4d9fff" opacity="0.24"/>
+    <circle cx="201.4" cy="88.2" r="1.73" fill="#f472b6" opacity="0.30"/>
+    <circle cx="1282.7" cy="127.2" r="1.03" fill="#38bdf8" opacity="0.15"/>
+    <circle cx="628.5" cy="334.1" r="1.44" fill="#a78bfa" opacity="0.24"/>
+    <circle cx="411.5" cy="328.6" r="1.72" fill="#fb923c" opacity="0.16"/>
+  </g>
+
+  <!-- Soft outer frame glow behind deck -->
+  <ellipse cx="800" cy="306" rx="195" ry="62" fill="#22d3ee" opacity="0.06"/>
+
+  <!-- Isometric Computing Deck -->
+  <g id="deck">
+    <!-- Left bevel wall & right bevel wall dropping crisply below top diamond -->
+    <path d="M634,291 L634,313 C634,319 639,324 648,328 L784,386 C790,389 795,390 800,390 L800,364 L634,291 Z"
+          fill="url(#deckSideLeft)" stroke="url(#deckRim)" stroke-width="1.6" stroke-linejoin="round"/>
+    <path d="M966,291 L966,313 C966,319 961,324 952,328 L816,386 C810,389 805,390 800,390 L800,364 L966,291 Z"
+          fill="url(#deckSideRight)" stroke="url(#deckRim)" stroke-width="1.6" stroke-linejoin="round"/>
+
+    <!-- Top chassis bevel (static blur cached once by compositor) -->
+    <path filter="url(#deckGlow)"
+          d="M786,216 C795,212 805,212 814,216 L958,279 C969,284 969,294 958,299 L814,361 C805,365 795,365 786,361 L642,299 C631,294 631,284 642,279 Z"
+          fill="#060c1a" stroke="url(#deckRim)" stroke-width="3.6" stroke-linejoin="round"/>
+    <!-- Inner bezel frame -->
+    <path d="M788,225 C796,222 804,222 812,225 L943,283 C952,287 952,293 943,297 L812,354 C804,357 796,357 788,354 L657,297 C648,293 648,287 657,283 Z"
+          fill="url(#deckScreen)" stroke="url(#deckRim)" stroke-width="1.5" opacity="0.95"/>
+
+    <!-- Recessed glowing cyan port slots clearly visible on left metallic bevel -->
+    <g filter="url(#softGlow)">
+      <line x1="654" y1="318" x2="674" y2="327" stroke="#083344" stroke-width="5.2" stroke-linecap="round"/>
+      <line x1="654" y1="318" x2="674" y2="327" stroke="#67e8f9" stroke-width="2.0" stroke-linecap="round"/>
+      <line x1="690" y1="334" x2="718" y2="346" stroke="#083344" stroke-width="5.6" stroke-linecap="round"/>
+      <line x1="690" y1="334" x2="718" y2="346" stroke="#38bdf8" stroke-width="2.0" stroke-linecap="round"/>
+      <line x1="734" y1="353" x2="754" y2="362" stroke="#083344" stroke-width="5.2" stroke-linecap="round"/>
+      <line x1="734" y1="353" x2="754" y2="362" stroke="#67e8f9" stroke-width="2.0" stroke-linecap="round"/>
+    </g>
+    <!-- Subtle violet accent trim on right bevel -->
+    <line x1="858" y1="357" x2="914" y2="333" stroke="#e879f9" stroke-width="1.8" stroke-linecap="round" opacity="0.82"/>
+
+    <!-- Symmetric circuit traces radiating from center hub -->
+    <g class="trace-anim" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" fill="none">
+      <!-- Left cyan traces -->
+      <g stroke="#22d3ee">
+        <path d="M800,288 L774,277 L750,287 L722,275"/>
+        <path d="M800,288 L766,299 L734,313"/>
+        <path d="M786,282 L786,262 L756,249"/>
+        <path d="M776,294 L742,294 L718,304"/>
+        <path d="M766,267 L732,267 L710,258"/>
+        <path d="M750,308 L776,320 L800,330"/>
+      </g>
+      <!-- Right blue-violet traces -->
+      <g stroke="#818cf8">
+        <path d="M800,288 L826,277 L850,287 L878,275"/>
+        <path d="M800,288 L834,299 L866,313"/>
+        <path d="M814,282 L814,262 L844,249"/>
+        <path d="M824,294 L858,294 L882,304"/>
+        <path d="M834,267 L868,267 L890,258"/>
+        <path d="M850,308 L824,320 L800,330"/>
+      </g>
+    </g>
+    <!-- Filled terminal pads -->
+    <g fill="#67e8f9">
+      <circle cx="722" cy="275" r="2.8"/>
+      <circle cx="734" cy="313" r="2.8"/>
+      <circle cx="756" cy="249" r="2.8"/>
+      <circle cx="718" cy="304" r="2.6"/>
+      <circle cx="710" cy="258" r="2.5"/>
+      <circle cx="750" cy="308" r="2.4"/>
+    </g>
+    <g fill="#c4b5fd">
+      <circle cx="878" cy="275" r="2.8"/>
+      <circle cx="866" cy="313" r="2.8"/>
+      <circle cx="844" cy="249" r="2.8"/>
+      <circle cx="882" cy="304" r="2.6"/>
+      <circle cx="890" cy="258" r="2.5"/>
+      <circle cx="850" cy="308" r="2.4"/>
+    </g>
+  </g>
+
+  <!-- Bilateral Brain Neural Network (44 filled point-like nodes, zero hollow rings) -->
+  <g id="brain-network">
+    <!-- Edges -->
+    <g>
+    <line class="link-g0" x1="786.0" y1="66.0" x2="758.0" y2="50.0" stroke="#38d9ff"/>
+    <line class="link-g1" x1="758.0" y1="50.0" x2="728.0" y2="60.0" stroke="#38d9ff"/>
+    <line class="link-g2" x1="728.0" y1="60.0" x2="702.0" y2="82.0" stroke="#38d9ff"/>
+    <line class="link-g3" x1="702.0" y1="82.0" x2="686.0" y2="110.0" stroke="#38d9ff"/>
+    <line class="link-g0" x1="686.0" y1="110.0" x2="682.0" y2="140.0" stroke="#38d9ff"/>
+    <line class="link-g1" x1="682.0" y1="140.0" x2="696.0" y2="166.0" stroke="#38d9ff"/>
+    <line class="link-g2" x1="696.0" y1="166.0" x2="724.0" y2="182.0" stroke="#38d9ff"/>
+    <line class="link-g3" x1="724.0" y1="182.0" x2="752.0" y2="192.0" stroke="#38d9ff"/>
+    <line class="link-g0" x1="752.0" y1="192.0" x2="774.0" y2="176.0" stroke="#38d9ff"/>
+    <line class="link-g1" x1="786.0" y1="66.0" x2="786.0" y2="98.0" stroke="#38d9ff"/>
+    <line class="link-g2" x1="786.0" y1="98.0" x2="786.0" y2="130.0" stroke="#38d9ff"/>
+    <line class="link-g3" x1="786.0" y1="130.0" x2="782.0" y2="158.0" stroke="#38d9ff"/>
+    <line class="link-g0" x1="782.0" y1="158.0" x2="774.0" y2="176.0" stroke="#38d9ff"/>
+    <line class="link-g1" x1="786.0" y1="66.0" x2="754.0" y2="80.0" stroke="#38d9ff"/>
+    <line class="link-g2" x1="758.0" y1="50.0" x2="754.0" y2="80.0" stroke="#38d9ff"/>
+    <line class="link-g3" x1="728.0" y1="60.0" x2="754.0" y2="80.0" stroke="#38d9ff"/>
+    <line class="link-g0" x1="728.0" y1="60.0" x2="728.0" y2="96.0" stroke="#38d9ff"/>
+    <line class="link-g1" x1="702.0" y1="82.0" x2="728.0" y2="96.0" stroke="#38d9ff"/>
+    <line class="link-g2" x1="754.0" y1="80.0" x2="728.0" y2="96.0" stroke="#38d9ff"/>
+    <line class="link-g3" x1="754.0" y1="80.0" x2="756.0" y2="110.0" stroke="#38d9ff"/>
+    <line class="link-g0" x1="786.0" y1="98.0" x2="754.0" y2="80.0" stroke="#38d9ff"/>
+    <line class="link-g1" x1="786.0" y1="98.0" x2="756.0" y2="110.0" stroke="#38d9ff"/>
+    <line class="link-g2" x1="686.0" y1="110.0" x2="728.0" y2="96.0" stroke="#38d9ff"/>
+    <line class="link-g3" x1="686.0" y1="110.0" x2="718.0" y2="126.0" stroke="#38d9ff"/>
+    <line class="link-g0" x1="728.0" y1="96.0" x2="718.0" y2="126.0" stroke="#38d9ff"/>
+    <line class="link-g1" x1="728.0" y1="96.0" x2="756.0" y2="110.0" stroke="#38d9ff"/>
+    <line class="link-g2" x1="682.0" y1="140.0" x2="718.0" y2="126.0" stroke="#38d9ff"/>
+    <line class="link-g3" x1="682.0" y1="140.0" x2="718.0" y2="156.0" stroke="#38d9ff"/>
+    <line class="link-g0" x1="718.0" y1="126.0" x2="748.0" y2="140.0" stroke="#38d9ff"/>
+    <line class="link-g1" x1="718.0" y1="126.0" x2="718.0" y2="156.0" stroke="#38d9ff"/>
+    <line class="link-g2" x1="756.0" y1="110.0" x2="748.0" y2="140.0" stroke="#38d9ff"/>
+    <line class="link-g3" x1="756.0" y1="110.0" x2="768.0" y2="134.0" stroke="#38d9ff"/>
+    <line class="link-g0" x1="786.0" y1="98.0" x2="768.0" y2="134.0" stroke="#38d9ff"/>
+    <line class="link-g1" x1="786.0" y1="130.0" x2="768.0" y2="134.0" stroke="#38d9ff"/>
+    <line class="link-g2" x1="768.0" y1="134.0" x2="748.0" y2="140.0" stroke="#38d9ff"/>
+    <line class="link-g3" x1="768.0" y1="134.0" x2="782.0" y2="158.0" stroke="#38d9ff"/>
+    <line class="link-g0" x1="696.0" y1="166.0" x2="718.0" y2="156.0" stroke="#38d9ff"/>
+    <line class="link-g1" x1="724.0" y1="182.0" x2="718.0" y2="156.0" stroke="#38d9ff"/>
+    <line class="link-g2" x1="724.0" y1="182.0" x2="748.0" y2="166.0" stroke="#38d9ff"/>
+    <line class="link-g3" x1="718.0" y1="156.0" x2="748.0" y2="166.0" stroke="#38d9ff"/>
+    <line class="link-g0" x1="748.0" y1="140.0" x2="748.0" y2="166.0" stroke="#38d9ff"/>
+    <line class="link-g1" x1="752.0" y1="192.0" x2="748.0" y2="166.0" stroke="#38d9ff"/>
+    <line class="link-g2" x1="774.0" y1="176.0" x2="748.0" y2="166.0" stroke="#38d9ff"/>
+    <line class="link-g3" x1="782.0" y1="158.0" x2="748.0" y2="166.0" stroke="#38d9ff"/>
+    <line class="link-g1" x1="814.0" y1="66.0" x2="842.0" y2="50.0" stroke="#60b8ff"/>
+    <line class="link-g2" x1="842.0" y1="50.0" x2="872.0" y2="60.0" stroke="#60b8ff"/>
+    <line class="link-g3" x1="872.0" y1="60.0" x2="898.0" y2="82.0" stroke="#60b8ff"/>
+    <line class="link-g0" x1="898.0" y1="82.0" x2="914.0" y2="110.0" stroke="#60b8ff"/>
+    <line class="link-g1" x1="914.0" y1="110.0" x2="918.0" y2="140.0" stroke="#60b8ff"/>
+    <line class="link-g2" x1="918.0" y1="140.0" x2="904.0" y2="166.0" stroke="#60b8ff"/>
+    <line class="link-g3" x1="904.0" y1="166.0" x2="876.0" y2="182.0" stroke="#60b8ff"/>
+    <line class="link-g0" x1="876.0" y1="182.0" x2="848.0" y2="192.0" stroke="#60b8ff"/>
+    <line class="link-g1" x1="848.0" y1="192.0" x2="826.0" y2="176.0" stroke="#60b8ff"/>
+    <line class="link-g2" x1="814.0" y1="66.0" x2="814.0" y2="98.0" stroke="#60b8ff"/>
+    <line class="link-g3" x1="814.0" y1="98.0" x2="814.0" y2="130.0" stroke="#60b8ff"/>
+    <line class="link-g0" x1="814.0" y1="130.0" x2="818.0" y2="158.0" stroke="#60b8ff"/>
+    <line class="link-g1" x1="818.0" y1="158.0" x2="826.0" y2="176.0" stroke="#60b8ff"/>
+    <line class="link-g2" x1="814.0" y1="66.0" x2="846.0" y2="80.0" stroke="#60b8ff"/>
+    <line class="link-g3" x1="842.0" y1="50.0" x2="846.0" y2="80.0" stroke="#60b8ff"/>
+    <line class="link-g0" x1="872.0" y1="60.0" x2="846.0" y2="80.0" stroke="#60b8ff"/>
+    <line class="link-g1" x1="872.0" y1="60.0" x2="872.0" y2="96.0" stroke="#60b8ff"/>
+    <line class="link-g2" x1="898.0" y1="82.0" x2="872.0" y2="96.0" stroke="#60b8ff"/>
+    <line class="link-g3" x1="846.0" y1="80.0" x2="872.0" y2="96.0" stroke="#60b8ff"/>
+    <line class="link-g0" x1="846.0" y1="80.0" x2="844.0" y2="110.0" stroke="#60b8ff"/>
+    <line class="link-g1" x1="814.0" y1="98.0" x2="846.0" y2="80.0" stroke="#60b8ff"/>
+    <line class="link-g2" x1="814.0" y1="98.0" x2="844.0" y2="110.0" stroke="#60b8ff"/>
+    <line class="link-g3" x1="914.0" y1="110.0" x2="872.0" y2="96.0" stroke="#60b8ff"/>
+    <line class="link-g0" x1="914.0" y1="110.0" x2="882.0" y2="126.0" stroke="#60b8ff"/>
+    <line class="link-g1" x1="872.0" y1="96.0" x2="882.0" y2="126.0" stroke="#60b8ff"/>
+    <line class="link-g2" x1="872.0" y1="96.0" x2="844.0" y2="110.0" stroke="#60b8ff"/>
+    <line class="link-g3" x1="918.0" y1="140.0" x2="882.0" y2="126.0" stroke="#60b8ff"/>
+    <line class="link-g0" x1="918.0" y1="140.0" x2="882.0" y2="156.0" stroke="#60b8ff"/>
+    <line class="link-g1" x1="882.0" y1="126.0" x2="852.0" y2="140.0" stroke="#60b8ff"/>
+    <line class="link-g2" x1="882.0" y1="126.0" x2="882.0" y2="156.0" stroke="#60b8ff"/>
+    <line class="link-g3" x1="844.0" y1="110.0" x2="852.0" y2="140.0" stroke="#60b8ff"/>
+    <line class="link-g0" x1="844.0" y1="110.0" x2="832.0" y2="134.0" stroke="#60b8ff"/>
+    <line class="link-g1" x1="814.0" y1="98.0" x2="832.0" y2="134.0" stroke="#60b8ff"/>
+    <line class="link-g2" x1="814.0" y1="130.0" x2="832.0" y2="134.0" stroke="#60b8ff"/>
+    <line class="link-g3" x1="832.0" y1="134.0" x2="852.0" y2="140.0" stroke="#60b8ff"/>
+    <line class="link-g0" x1="832.0" y1="134.0" x2="818.0" y2="158.0" stroke="#60b8ff"/>
+    <line class="link-g1" x1="904.0" y1="166.0" x2="882.0" y2="156.0" stroke="#60b8ff"/>
+    <line class="link-g2" x1="876.0" y1="182.0" x2="882.0" y2="156.0" stroke="#60b8ff"/>
+    <line class="link-g3" x1="876.0" y1="182.0" x2="852.0" y2="166.0" stroke="#60b8ff"/>
+    <line class="link-g0" x1="882.0" y1="156.0" x2="852.0" y2="166.0" stroke="#60b8ff"/>
+    <line class="link-g1" x1="852.0" y1="140.0" x2="852.0" y2="166.0" stroke="#60b8ff"/>
+    <line class="link-g2" x1="848.0" y1="192.0" x2="852.0" y2="166.0" stroke="#60b8ff"/>
+    <line class="link-g3" x1="826.0" y1="176.0" x2="852.0" y2="166.0" stroke="#60b8ff"/>
+    <line class="link-g0" x1="818.0" y1="158.0" x2="852.0" y2="166.0" stroke="#60b8ff"/>
+    <line class="stem-line" x1="774" y1="176" x2="800.0" y2="206" stroke="#38bdf8"/>
+    <line class="stem-line" x1="826.0" y1="176" x2="800.0" y2="206" stroke="#818cf8"/>
+    <line class="stem-line" x1="800.0" y1="206" x2="800.0" y2="288" stroke="url(#stemGrad)"/>
+    </g>
+    <!-- Soft static outer halos (zero per-frame blur repaints) -->
+    <g>
+    <circle cx="786.0" cy="66.0" r="5.51" fill="#22e6ff" opacity="0.22"/>
+    <circle cx="758.0" cy="50.0" r="6.98" fill="#22e6ff" opacity="0.22"/>
+    <circle cx="728.0" cy="60.0" r="5.51" fill="#22e6ff" opacity="0.22"/>
+    <circle cx="702.0" cy="82.0" r="5.51" fill="#22e6ff" opacity="0.22"/>
+    <circle cx="686.0" cy="110.0" r="6.98" fill="#22e6ff" opacity="0.22"/>
+    <circle cx="682.0" cy="140.0" r="5.51" fill="#22e6ff" opacity="0.22"/>
+    <circle cx="696.0" cy="166.0" r="5.51" fill="#22e6ff" opacity="0.22"/>
+    <circle cx="724.0" cy="182.0" r="5.51" fill="#22e6ff" opacity="0.22"/>
+    <circle cx="752.0" cy="192.0" r="5.51" fill="#22e6ff" opacity="0.22"/>
+    <circle cx="774.0" cy="176.0" r="6.98" fill="#22e6ff" opacity="0.22"/>
+    <circle cx="786.0" cy="98.0" r="5.51" fill="#22e6ff" opacity="0.22"/>
+    <circle cx="786.0" cy="130.0" r="5.51" fill="#22e6ff" opacity="0.22"/>
+    <circle cx="782.0" cy="158.0" r="5.51" fill="#22e6ff" opacity="0.22"/>
+    <circle cx="754.0" cy="80.0" r="6.98" fill="#22e6ff" opacity="0.22"/>
+    <circle cx="728.0" cy="96.0" r="5.51" fill="#22e6ff" opacity="0.22"/>
+    <circle cx="756.0" cy="110.0" r="6.98" fill="#22e6ff" opacity="0.22"/>
+    <circle cx="718.0" cy="126.0" r="5.51" fill="#22e6ff" opacity="0.22"/>
+    <circle cx="748.0" cy="140.0" r="6.98" fill="#22e6ff" opacity="0.22"/>
+    <circle cx="718.0" cy="156.0" r="5.51" fill="#22e6ff" opacity="0.22"/>
+    <circle cx="748.0" cy="166.0" r="5.51" fill="#22e6ff" opacity="0.22"/>
+    <circle cx="768.0" cy="134.0" r="5.51" fill="#22e6ff" opacity="0.22"/>
+    <circle cx="814.0" cy="66.0" r="5.51" fill="#a78bfa" opacity="0.22"/>
+    <circle cx="842.0" cy="50.0" r="6.98" fill="#a78bfa" opacity="0.22"/>
+    <circle cx="872.0" cy="60.0" r="5.51" fill="#a78bfa" opacity="0.22"/>
+    <circle cx="898.0" cy="82.0" r="5.51" fill="#a78bfa" opacity="0.22"/>
+    <circle cx="914.0" cy="110.0" r="6.98" fill="#a78bfa" opacity="0.22"/>
+    <circle cx="918.0" cy="140.0" r="5.51" fill="#a78bfa" opacity="0.22"/>
+    <circle cx="904.0" cy="166.0" r="5.51" fill="#a78bfa" opacity="0.22"/>
+    <circle cx="876.0" cy="182.0" r="5.51" fill="#a78bfa" opacity="0.22"/>
+    <circle cx="848.0" cy="192.0" r="5.51" fill="#a78bfa" opacity="0.22"/>
+    <circle cx="826.0" cy="176.0" r="6.98" fill="#a78bfa" opacity="0.22"/>
+    <circle cx="814.0" cy="98.0" r="5.51" fill="#a78bfa" opacity="0.22"/>
+    <circle cx="814.0" cy="130.0" r="5.51" fill="#a78bfa" opacity="0.22"/>
+    <circle cx="818.0" cy="158.0" r="5.51" fill="#a78bfa" opacity="0.22"/>
+    <circle cx="846.0" cy="80.0" r="6.98" fill="#a78bfa" opacity="0.22"/>
+    <circle cx="872.0" cy="96.0" r="5.51" fill="#a78bfa" opacity="0.22"/>
+    <circle cx="844.0" cy="110.0" r="6.98" fill="#a78bfa" opacity="0.22"/>
+    <circle cx="882.0" cy="126.0" r="5.51" fill="#a78bfa" opacity="0.22"/>
+    <circle cx="852.0" cy="140.0" r="6.98" fill="#a78bfa" opacity="0.22"/>
+    <circle cx="882.0" cy="156.0" r="5.51" fill="#a78bfa" opacity="0.22"/>
+    <circle cx="852.0" cy="166.0" r="5.51" fill="#a78bfa" opacity="0.22"/>
+    <circle cx="832.0" cy="134.0" r="5.51" fill="#a78bfa" opacity="0.22"/>
+    </g>
+    <!-- Crisp filled point cores -->
+    <g>
+    <circle class="node-g0" cx="786.0" cy="66.0" r="2.45" fill="#e0faff"/>
+    <circle class="node-g1" cx="758.0" cy="50.0" r="3.10" fill="#e0faff"/>
+    <circle class="node-g2" cx="728.0" cy="60.0" r="2.45" fill="#e0faff"/>
+    <circle class="node-g3" cx="702.0" cy="82.0" r="2.45" fill="#e0faff"/>
+    <circle class="node-g4" cx="686.0" cy="110.0" r="3.10" fill="#e0faff"/>
+    <circle class="node-g5" cx="682.0" cy="140.0" r="2.45" fill="#e0faff"/>
+    <circle class="node-g0" cx="696.0" cy="166.0" r="2.45" fill="#e0faff"/>
+    <circle class="node-g1" cx="724.0" cy="182.0" r="2.45" fill="#e0faff"/>
+    <circle class="node-g2" cx="752.0" cy="192.0" r="2.45" fill="#e0faff"/>
+    <circle class="node-g3" cx="774.0" cy="176.0" r="3.10" fill="#e0faff"/>
+    <circle class="node-g4" cx="786.0" cy="98.0" r="2.45" fill="#e0faff"/>
+    <circle class="node-g5" cx="786.0" cy="130.0" r="2.45" fill="#e0faff"/>
+    <circle class="node-g0" cx="782.0" cy="158.0" r="2.45" fill="#e0faff"/>
+    <circle class="node-g1" cx="754.0" cy="80.0" r="3.10" fill="#e0faff"/>
+    <circle class="node-g2" cx="728.0" cy="96.0" r="2.45" fill="#e0faff"/>
+    <circle class="node-g3" cx="756.0" cy="110.0" r="3.10" fill="#e0faff"/>
+    <circle class="node-g4" cx="718.0" cy="126.0" r="2.45" fill="#e0faff"/>
+    <circle class="node-g5" cx="748.0" cy="140.0" r="3.10" fill="#e0faff"/>
+    <circle class="node-g0" cx="718.0" cy="156.0" r="2.45" fill="#e0faff"/>
+    <circle class="node-g1" cx="748.0" cy="166.0" r="2.45" fill="#e0faff"/>
+    <circle class="node-g2" cx="768.0" cy="134.0" r="2.45" fill="#e0faff"/>
+    <circle class="node-g2" cx="814.0" cy="66.0" r="2.45" fill="#ede9fe"/>
+    <circle class="node-g3" cx="842.0" cy="50.0" r="3.10" fill="#ede9fe"/>
+    <circle class="node-g4" cx="872.0" cy="60.0" r="2.45" fill="#ede9fe"/>
+    <circle class="node-g5" cx="898.0" cy="82.0" r="2.45" fill="#ede9fe"/>
+    <circle class="node-g0" cx="914.0" cy="110.0" r="3.10" fill="#ede9fe"/>
+    <circle class="node-g1" cx="918.0" cy="140.0" r="2.45" fill="#ede9fe"/>
+    <circle class="node-g2" cx="904.0" cy="166.0" r="2.45" fill="#ede9fe"/>
+    <circle class="node-g3" cx="876.0" cy="182.0" r="2.45" fill="#ede9fe"/>
+    <circle class="node-g4" cx="848.0" cy="192.0" r="2.45" fill="#ede9fe"/>
+    <circle class="node-g5" cx="826.0" cy="176.0" r="3.10" fill="#ede9fe"/>
+    <circle class="node-g0" cx="814.0" cy="98.0" r="2.45" fill="#ede9fe"/>
+    <circle class="node-g1" cx="814.0" cy="130.0" r="2.45" fill="#ede9fe"/>
+    <circle class="node-g2" cx="818.0" cy="158.0" r="2.45" fill="#ede9fe"/>
+    <circle class="node-g3" cx="846.0" cy="80.0" r="3.10" fill="#ede9fe"/>
+    <circle class="node-g4" cx="872.0" cy="96.0" r="2.45" fill="#ede9fe"/>
+    <circle class="node-g5" cx="844.0" cy="110.0" r="3.10" fill="#ede9fe"/>
+    <circle class="node-g0" cx="882.0" cy="126.0" r="2.45" fill="#ede9fe"/>
+    <circle class="node-g1" cx="852.0" cy="140.0" r="3.10" fill="#ede9fe"/>
+    <circle class="node-g2" cx="882.0" cy="156.0" r="2.45" fill="#ede9fe"/>
+    <circle class="node-g3" cx="852.0" cy="166.0" r="2.45" fill="#ede9fe"/>
+    <circle class="node-g4" cx="832.0" cy="134.0" r="2.45" fill="#ede9fe"/>
+    <circle cx="800.0" cy="206" r="8.5" fill="#22e6ff" opacity="0.28"/>
+    <circle class="node-g0" cx="800.0" cy="206" r="3.4" fill="#f0fdff"/>
+    <circle cx="800.0" cy="288" r="9.5" fill="#38bdf8" opacity="0.28"/>
+    <circle class="node-g3" cx="800.0" cy="288" r="3.8" fill="#ffffff"/>
+    </g>
+  </g>
+
+  <!-- Geometric LEXIDECK wordmark positioned cleanly above the Home greeting pill -->
+  <g id="wordmark" filter="url(#softGlow)" opacity="1">
+    <path d="M4,4 H20 V82 H54 V96 H4 Z" transform="translate(708.88,408.00) scale(0.3400)" fill="url(#wmFill)" fill-rule="evenodd" stroke="url(#wmStroke)" stroke-width="2.1" stroke-linejoin="round"/>
+    <path d="M4,4 H54 V18 H20 V42 H49 V56 H20 V82 H54 V96 H4 Z" transform="translate(732.00,408.00) scale(0.3400)" fill="url(#wmFill)" fill-rule="evenodd" stroke="url(#wmStroke)" stroke-width="2.1" stroke-linejoin="round"/>
+    <path d="M2,4 H21 L33,35 L45,4 H64 L42,49 L65,96 H46 L33,63 L20,96 H1 L24,49 Z" transform="translate(755.80,408.00) scale(0.3400)" fill="url(#wmFill)" fill-rule="evenodd" stroke="url(#wmStroke)" stroke-width="2.1" stroke-linejoin="round"/>
+    <path d="M4,4 H20 V96 H4 Z" transform="translate(782.32,408.00) scale(0.3400)" fill="url(#wmFill)" fill-rule="evenodd" stroke="url(#wmStroke)" stroke-width="2.1" stroke-linejoin="round"/>
+    <path d="M4,4 H34 C53,4 62,18 62,50 C62,82 53,96 34,96 H4 Z M20,18 V82 H33 C42,82 46,72 46,50 C46,28 42,18 33,18 Z" transform="translate(794.56,408.00) scale(0.3400)" fill="url(#wmFill)" fill-rule="evenodd" stroke="url(#wmStroke)" stroke-width="2.1" stroke-linejoin="round"/>
+    <path d="M4,4 H54 V18 H20 V42 H49 V56 H20 V82 H54 V96 H4 Z" transform="translate(820.40,408.00) scale(0.3400)" fill="url(#wmFill)" fill-rule="evenodd" stroke="url(#wmStroke)" stroke-width="2.1" stroke-linejoin="round"/>
+    <path d="M58,25 C52,18 45,16 36,16 C23,16 18,28 18,50 C18,72 23,84 36,84 C45,84 52,81 58,74 L60,88 C53,94 45,98 34,98 C12,98 2,81 2,50 C2,19 12,2 34,2 C45,2 53,5 60,12 Z" transform="translate(844.20,408.00) scale(0.3400)" fill="url(#wmFill)" fill-rule="evenodd" stroke="url(#wmStroke)" stroke-width="2.1" stroke-linejoin="round"/>
+    <path d="M4,4 H20 V42 L45,4 H63 L36,47 L64,96 H45 L25,58 L20,65 V96 H4 Z" transform="translate(869.36,408.00) scale(0.3400)" fill="url(#wmFill)" fill-rule="evenodd" stroke="url(#wmStroke)" stroke-width="2.1" stroke-linejoin="round"/>
+  </g>
+  </g>
+</svg>

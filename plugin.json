@@ -1,0 +1,17 @@
+{
+  "name": "lexideck",
+  "displayName": "Lexideck",
+  "version": "1.0.0",
+  "description": "High-contrast dark theme suite modeled on the Lexideck Technologies website, with a flagship six-agent preset (bilateral brain-network SVG logo) and six agent presets featuring animated LED pointillism ocular assemblies.",
+  "logo": "assets/logo.svg",
+  "author": {
+    "name": "Lexideck Technologies"
+  },
+  "repository": "https://github.com/gusthemole/lexideck-antigravity-theme",
+  "homepage": "https://github.com/gusthemole/lexideck-antigravity-theme",
+  "suggestedPrompts": [
+    "Swap Anna pink error and Titus orange warning roles in the flagship preset",
+    "Tune the Home SVG scale, placement, or LED cascade animation speed",
+    "Adjust panel contrast or switch which agent accents the flagship UI"
+  ]
+}

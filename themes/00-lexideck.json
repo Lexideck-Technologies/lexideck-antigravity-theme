@@ -1,0 +1,52 @@
+{
+  "id": "lexideck",
+  "label": "Lexideck",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0a0c0e",
+    "foreground": "#e9ecee",
+    "primary": "#4d9fff",
+    "primaryForeground": "#0a0c0e",
+    "codeForeground": "#c9b8fd",
+    "sidebar": "#111417",
+    "card": "#161a1e",
+    "homeGlow": "#a78bfa38",
+    "border": "#232a30cc",
+    "cardBorder": "#2f3840e6",
+    "link": "#8fc4ff",
+    "success": "#4ade80",
+    "warning": "#fb923c",
+    "error": "#f472b6",
+    "sidebarStrong": "#0e1013",
+    "cardStrong": "#1b2025",
+    "borderStrong": "#3a444e",
+    "cardBorderStrong": "#4b5763"
+  },
+  "syntax": {
+    "comment": "#9aa4ad",
+    "punctuation": "#e9ecee",
+    "variable": "#e2e7ec",
+    "keyword": "#4d9fff",
+    "tag": "#8fc4ff",
+    "attrName": "#8fc4ff",
+    "function": "#4ade80",
+    "inserted": "#4ade80",
+    "string": "#8fe9b3",
+    "attrValue": "#8fe9b3",
+    "className": "#a78bfa",
+    "property": "#c9b8fd",
+    "builtin": "#c9b8fd",
+    "constant": "#f472b6",
+    "regex": "#f9a8d1",
+    "deleted": "#f472b6",
+    "number": "#fb923c",
+    "operator": "#fdba74"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/home-lexideck.svg",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}
