@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 114" width="880" height="114" role="img" aria-label="Lexideck website dark palette and WCAG contrast ratios">
+  <title>Lexideck Dark Palette and Contrast</title>
+  <rect width="880" height="114" rx="16" fill="#111417" stroke="#232a30" stroke-width="1.2"/>
+  <g>
+    <rect x="18.0" y="22" width="86.7" height="44" rx="8" fill="#0a0c0e" stroke="#232a30" stroke-width="1.1"/>
+    <text x="61.3" y="49" text-anchor="middle" fill="#e9ecee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700">base</text>
+    <text x="61.3" y="82" text-anchor="middle" fill="#e9ecee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">OBS BG</text>
+    <text x="61.3" y="97" text-anchor="middle" fill="#9aa4ad" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">#0a0c0e</text>
+  </g>
+  <g>
+    <rect x="112.7" y="22" width="86.7" height="44" rx="8" fill="#111417" stroke="#232a30" stroke-width="1.1"/>
+    <text x="156.0" y="49" text-anchor="middle" fill="#e9ecee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700">surface</text>
+    <text x="156.0" y="82" text-anchor="middle" fill="#e9ecee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">PANEL</text>
+    <text x="156.0" y="97" text-anchor="middle" fill="#9aa4ad" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">#111417</text>
+  </g>
+  <g>
+    <rect x="207.3" y="22" width="86.7" height="44" rx="8" fill="#e9ecee" stroke="#232a30" stroke-width="1.1"/>
+    <text x="250.7" y="49" text-anchor="middle" fill="#0a0c0e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700">16.5:1</text>
+    <text x="250.7" y="82" text-anchor="middle" fill="#e9ecee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">TEXT</text>
+    <text x="250.7" y="97" text-anchor="middle" fill="#9aa4ad" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">#e9ecee</text>
+  </g>
+  <g>
+    <rect x="302.0" y="22" width="86.7" height="44" rx="8" fill="#4d9fff" stroke="#232a30" stroke-width="1.1"/>
+    <text x="345.3" y="49" text-anchor="middle" fill="#0a0c0e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700">7.2:1</text>
+    <text x="345.3" y="82" text-anchor="middle" fill="#e9ecee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">LEXI</text>
+    <text x="345.3" y="97" text-anchor="middle" fill="#9aa4ad" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">#4d9fff</text>
+  </g>
+  <g>
+    <rect x="396.7" y="22" width="86.7" height="44" rx="8" fill="#ffffff" stroke="#232a30" stroke-width="1.1"/>
+    <text x="440.0" y="49" text-anchor="middle" fill="#0a0c0e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700">19.6:1</text>
+    <text x="440.0" y="82" text-anchor="middle" fill="#e9ecee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">DEXTER</text>
+    <text x="440.0" y="97" text-anchor="middle" fill="#9aa4ad" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">#ffffff</text>
+  </g>
+  <g>
+    <rect x="491.3" y="22" width="86.7" height="44" rx="8" fill="#a78bfa" stroke="#232a30" stroke-width="1.1"/>
+    <text x="534.7" y="49" text-anchor="middle" fill="#0a0c0e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700">7.2:1</text>
+    <text x="534.7" y="82" text-anchor="middle" fill="#e9ecee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">MAISIE</text>
+    <text x="534.7" y="97" text-anchor="middle" fill="#9aa4ad" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">#a78bfa</text>
+  </g>
+  <g>
+    <rect x="586.0" y="22" width="86.7" height="44" rx="8" fill="#4ade80" stroke="#232a30" stroke-width="1.1"/>
+    <text x="629.3" y="49" text-anchor="middle" fill="#0a0c0e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700">11.2:1</text>
+    <text x="629.3" y="82" text-anchor="middle" fill="#e9ecee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">GUS</text>
+    <text x="629.3" y="97" text-anchor="middle" fill="#9aa4ad" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">#4ade80</text>
+  </g>
+  <g>
+    <rect x="680.7" y="22" width="86.7" height="44" rx="8" fill="#f472b6" stroke="#232a30" stroke-width="1.1"/>
+    <text x="724.0" y="49" text-anchor="middle" fill="#0a0c0e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700">7.4:1</text>
+    <text x="724.0" y="82" text-anchor="middle" fill="#e9ecee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">ANNA</text>
+    <text x="724.0" y="97" text-anchor="middle" fill="#9aa4ad" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">#f472b6</text>
+  </g>
+  <g>
+    <rect x="775.3" y="22" width="86.7" height="44" rx="8" fill="#fb923c" stroke="#232a30" stroke-width="1.1"/>
+    <text x="818.7" y="49" text-anchor="middle" fill="#0a0c0e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" font-weight="700">8.7:1</text>
+    <text x="818.7" y="82" text-anchor="middle" fill="#e9ecee" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="700">TITUS</text>
+    <text x="818.7" y="97" text-anchor="middle" fill="#9aa4ad" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">#fb923c</text>
+  </g>
+</svg>
