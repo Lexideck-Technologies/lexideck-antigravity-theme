@@ -30,7 +30,7 @@ Copy this folder into your global Antigravity plugins directory as `lexideck/`:
 Or clone this repo and install the directory with the Antigravity CLI if available:
 
 ```powershell
-git clone https://github.com/gusthemole/lexideck-antigravity-theme
+git clone https://github.com/Lexideck-Technologies/lexideck-antigravity-theme
 agy plugin install .\lexideck-antigravity-theme
 ```
 
