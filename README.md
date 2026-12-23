@@ -42,7 +42,11 @@ Built on the exact obsidian foundation of the Lexideck Technologies website (`#0
 
 ## OpenAI Codex quick import
 
-Copy this string from [`codex/lexideck.txt`](codex/lexideck.txt) and paste it into **Settings > Appearance > Dark theme > Import theme** in OpenAI Codex desktop:
+**[Open the Lexideck Codex theme picker](https://lexideck-codex-themes.lexideck.chatgpt.site/)**
+
+Choose the flagship or one of six agent presets and select **Copy**. In Codex desktop, go to **Settings → Appearance → Dark theme → Import theme**, paste the copied text, and select **Import**.
+
+The flagship import string is also available in [`codex/lexideck.txt`](codex/lexideck.txt) and below.
 
 ```text
 codex-theme-v1:{"codeThemeId":"codex","theme":{"accent":"#4d9fff","contrast":60,"fonts":{"code":null,"ui":null},"ink":"#e9ecee","opaqueWindows":true,"semanticColors":{"diffAdded":"#4ade80","diffRemoved":"#f472b6","skill":"#a78bfa"},"surface":"#0a0c0e"},"variant":"dark"}
