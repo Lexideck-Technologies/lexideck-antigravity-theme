@@ -1,0 +1,16 @@
+appearanceDarkCodeThemeId = "codex"
+
+[desktop.appearanceDarkChromeTheme]
+accent = "#4d9fff"
+accentSource = "custom"
+contrast = 60
+ink = "#e9ecee"
+opaqueWindows = true
+surface = "#0a0c0e"
+
+[desktop.appearanceDarkChromeTheme.fonts]
+
+[desktop.appearanceDarkChromeTheme.semanticColors]
+diffAdded = "#4ade80"
+diffRemoved = "#f472b6"
+skill = "#a78bfa"

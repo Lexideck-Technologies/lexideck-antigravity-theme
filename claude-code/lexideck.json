@@ -1,0 +1,12 @@
+{
+  "name": "Lexideck",
+  "base": "dark",
+  "overrides": {
+    "text": "#e9ecee",
+    "claude": "#4d9fff",
+    "permission": "#4d9fff",
+    "success": "#4ade80",
+    "warning": "#fb923c",
+    "error": "#f472b6"
+  }
+}
